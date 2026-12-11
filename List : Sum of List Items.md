@@ -9,9 +9,14 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-
-Add code here
+list=[10,20,30,40,50,60]
+result=sum(list)
+print(list)
+print("Total=",result)
 
 ## Output
+<img width="787" height="92" alt="image" src="https://github.com/user-attachments/assets/967d49bb-0c59-4ca2-87e0-08653510cd93" />
+
 
 ## Result
+Program executed successfully to find sum of list.
